@@ -1,6 +1,6 @@
 {
-    "version":  "2.15.45",
-    "url":  "https://raw.githubusercontent.com/cyusufyesil-code/zellcad-releases/main/installers/ZELLCAD-2.15.45-setup.exe",
-    "notes":  "",
-    "sha256":  "d8b16ff0809e177b97888c30cdc928b16d4eef9ab186c6d0c64c02967004aa19"
+  "version": "2.15.46",
+  "url": "https://raw.githubusercontent.com/cyusufyesil-code/zellcad-releases/main/installers/ZELLCAD-2.15.46-setup.exe",
+  "notes": "",
+  "sha256": "59c18af2b3b7ca7718a395f576fa9f62075159bb42bbd676436ee85423a809dd"
 }
